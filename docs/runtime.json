@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "python": "3.12.2",
+  "platform": "macOS-26.7.4-arm64-arm-64bit",
+  "runtime_kind": "Local Git plumbing, concurrent proposals and SQLite CLI restart",
+  "pid": 51892,
+  "checks": {
+    "two_generated_repositories": true,
+    "proposals_leave_main_unchanged": true,
+    "preview_shows_change": true,
+    "one_concurrent_winner": true,
+    "stale_sibling_rejected": true,
+    "fast_forward_history": true,
+    "selected_blob_visible": true,
+    "issues_survive_cli_restart": true,
+    "second_repo_unaffected": true
+  },
+  "cleanup": {
+    "reader_reaped": true,
+    "temporary_lab_removed": true
+  },
+  "catalog": [
+    {
+      "repo": "harbor",
+      "main": "86b074a3629dd09744f7442bfe54ecbc82593a6a"
+    },
+    {
+      "repo": "willow",
+      "main": "fc65cb7d4a48831fd5513e53306935e7f6202113"
+    }
+  ],
+  "branches_before": {
+    "main": "86b074a3629dd09744f7442bfe54ecbc82593a6a",
+    "proposal/dawn": "598c24d5bee0cb7e36b1b8658a5c90c6554e9825",
+    "proposal/dusk": "8a6f4f8839451ede08a670a32f1da34a9badace0"
+  },
+  "proposals": [
+    {
+      "branch": "proposal/dawn",
+      "base": "86b074a3629dd09744f7442bfe54ecbc82593a6a",
+      "tip": "598c24d5bee0cb7e36b1b8658a5c90c6554e9825",
+      "path": "notes/welcome.md"
+    },
+    {
+      "branch": "proposal/dusk",
+      "base": "86b074a3629dd09744f7442bfe54ecbc82593a6a",
+      "tip": "8a6f4f8839451ede08a670a32f1da34a9badace0",
+      "path": "notes/welcome.md"
+    }
+  ],
+  "preview": {
+    "from": "86b074a3629dd09744f7442bfe54ecbc82593a6a",
+    "to": "598c24d5bee0cb7e36b1b8658a5c90c6554e9825",
+    "bytes": 218,
+    "truncated": false,
+    "patch": "diff --git a/notes/welcome.md b/notes/welcome.md\nindex 74de68e..e60705e 100644\n--- a/notes/welcome.md\n+++ b/notes/welcome.md\n@@ -1,2 +1,2 @@\n # Harbor\n-Watch the tide at the blue pier.\n+Watch the tide at the red pier.\n"
+  },
+  "promotion_attempts": [
+    {
+      "name": "dawn",
+      "result": "conflict"
+    },
+    {
+      "name": "dusk",
+      "result": "promoted",
+      "previous": "86b074a3629dd09744f7442bfe54ecbc82593a6a",
+      "main": "8a6f4f8839451ede08a670a32f1da34a9badace0"
+    }
+  ],
+  "stale_sibling": "not a fast-forward",
+  "branches_after": {
+    "main": "8a6f4f8839451ede08a670a32f1da34a9badace0",
+    "proposal/dawn": "598c24d5bee0cb7e36b1b8658a5c90c6554e9825",
+    "proposal/dusk": "8a6f4f8839451ede08a670a32f1da34a9badace0"
+  },
+  "history": [
+    {
+      "commit": "8a6f4f8839451ede08a670a32f1da34a9badace0",
+      "title": "Describe the green pier"
+    },
+    {
+      "commit": "86b074a3629dd09744f7442bfe54ecbc82593a6a",
+      "title": "Start the field notes"
+    }
+  ],
+  "snapshot": {
+    "head": "8a6f4f8839451ede08a670a32f1da34a9badace0",
+    "blob": "f26fb957c55c77510afa6afaa1f30ab6f05df826",
+    "text": "# Harbor\nWatch the tide at the green pier.\n"
+  },
+  "issue": {
+    "id": 1,
+    "repo": "harbor",
+    "title": "Check the tide notes",
+    "status": "closed",
+    "version": 2
+  },
+  "reader_pid": 51941,
+  "issues_after_restart": [
+    {
+      "id": 1,
+      "repo": "harbor",
+      "title": "Check the tide notes",
+      "status": "closed",
+      "version": 2
+    }
+  ],
+  "observed_seconds": 1.008209
+}
